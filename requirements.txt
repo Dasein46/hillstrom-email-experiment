@@ -1,5 +1,5 @@
-pandas
-scipy
-statsmodels
-matplotlib
-ipykernel
+ipykernel==7.4.0
+matplotlib==3.11.2
+pandas==3.1.1
+scipy==1.17.1
+statsmodels==0.14.6
